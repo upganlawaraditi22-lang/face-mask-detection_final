@@ -1,0 +1,44 @@
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.whl
+
+# ── Virtual Environments ─────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ── Dataset (too large for GitHub) ──────────────────────────
+dataset/
+
+# ── Trained Model (upload separately or use Git LFS) ────────
+mask_detector.h5
+
+# ── Jupyter Notebooks checkpoints ───────────────────────────
+.ipynb_checkpoints/
+
+# ── OS Files ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE / Editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs & Output ────────────────────────────────────────────
+*.log
+training_plot.png
+
+# ── Environment Variables ────────────────────────────────────
+.env
